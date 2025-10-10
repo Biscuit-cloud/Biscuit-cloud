@@ -16,7 +16,10 @@ Lab10
 ### Socials
 
 <p align="left"> <a href="https://www.github.com/Biscuit-cloud" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
-
+<img
+src="[https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzRoZGJidzRhaDZhbHhyeXZ5
+bjQxbDl4eW5lcXJpamZ1aXhjdWhqeCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/
+M9gbBd9nbDrOTu1Mqx/giphy.gif](https://iso.500px.com/wp-content/uploads/2016/11/stock-photo-159533631-1500x1000.jpg)" width="100" height="100" />
 ![](https://komarev.com/ghpvc/?username=your-github-username&color=green)
 ### Badges
 

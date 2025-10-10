@@ -17,10 +17,7 @@ Lab10
 
 <p align="left"> <a href="https://www.github.com/Biscuit-cloud" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
 
-<img
-src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzRoZGJidzRhaDZhbHhyeXZ5
-bjQxbDl4eW5lcXJpamZ1aXhjdWhqeCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/
-M9gbBd9nbDrOTu1Mqx/giphy.gif](https://iso.500px.com/wp-content/uploads/2016/11/stock-photo-159533631-1500x1000.jpg)](https://www.google.com/url?sa=i&url=https%3A%2F%2Fiso.500px.com%2F11-outstanding-photos-show-connections%2F&psig=AOvVaw0dJeoALdAfxccMylYKT1BX&ust=1760151256069000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCMiK28fQmJADFQAAAAAdAAAAABAL)](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmgwZ2ZpaHJidzVvcjEwcWIwenZvenlnN254NWQ2anpvOWJ2N2tlMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jnQYWZ0T4mkhCmkzcn/giphy.gif" width="100" height="100" />
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzRoZGJidzRhaDZhbHhyeXZ5bjQxbDl4eW5lcXJpamZ1aXhjdWhqeCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" height="100" />
 
 ![](https://komarev.com/ghpvc/?username=your-github-username&color=green)
 ### Badges
